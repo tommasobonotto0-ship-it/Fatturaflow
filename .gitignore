@@ -1,0 +1,12 @@
+.venv/
+dist/
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dmg_tmp/
+*.dmg
+*.ips
+*.db
+.DS_Store
